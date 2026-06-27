@@ -26,7 +26,7 @@ Sistem ini mengimplementasikan alur lengkap **Case-Based Reasoning (CBR)**:
 
 ### 1. Clone Repository
 
-- git clone `https://github.com/USERNAME/project_cbr.git`
+- git clone `https://github.com/zahwanbl/TugasPenalaranKomputer-SUMCPMK3-CBR.git`
 - **cd project_cbr**
 
 ### 2. Buat Virtual Environment

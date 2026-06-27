@@ -1,0 +1,22 @@
+[
+    {
+        "query": "pencurian kendaraan bermotor",
+        "ground_truth": "case_001"
+    },
+    {
+        "query": "pencurian sepeda motor",
+        "ground_truth": "case_002"
+    },
+    {
+        "query": "mengambil barang milik orang lain",
+        "ground_truth": "case_003"
+    },
+    {
+        "query": "pencurian dengan pemberatan",
+        "ground_truth": "case_004"
+    },
+    {
+        "query": "pencurian uang tunai",
+        "ground_truth": "case_005"
+    }
+]
